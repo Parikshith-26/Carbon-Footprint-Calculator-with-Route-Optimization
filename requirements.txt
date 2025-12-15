@@ -1,0 +1,9 @@
+streamlit
+streamlit-option-menu
+pandas
+plotly
+openrouteservice
+osmnx
+networkx
+geopandas
+scikit-learn
